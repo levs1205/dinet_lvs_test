@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 16
+VisualStudioVersion = 16.0.36422.26
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "WindowsServiceOrders", "WindowsServiceOrders\WindowsServiceOrders.csproj", "{79DD02E9-C7AA-4917-BF86-3CAB8D971AF7}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{79DD02E9-C7AA-4917-BF86-3CAB8D971AF7}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{79DD02E9-C7AA-4917-BF86-3CAB8D971AF7}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{79DD02E9-C7AA-4917-BF86-3CAB8D971AF7}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{79DD02E9-C7AA-4917-BF86-3CAB8D971AF7}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {BEAAD223-C710-4DB6-A314-175FB4244AC3}
+	EndGlobalSection
+EndGlobal

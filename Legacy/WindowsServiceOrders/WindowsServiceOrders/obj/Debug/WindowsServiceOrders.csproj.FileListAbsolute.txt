@@ -1,0 +1,7 @@
+C:\Code\Evalutation\OrdenesCompra\Legacy\WindowsServiceOrders\WindowsServiceOrders\bin\Debug\WindowsServiceOrders.exe.config
+C:\Code\Evalutation\OrdenesCompra\Legacy\WindowsServiceOrders\WindowsServiceOrders\bin\Debug\WindowsServiceOrders.exe
+C:\Code\Evalutation\OrdenesCompra\Legacy\WindowsServiceOrders\WindowsServiceOrders\bin\Debug\WindowsServiceOrders.pdb
+C:\Code\Evalutation\OrdenesCompra\Legacy\WindowsServiceOrders\WindowsServiceOrders\obj\Debug\WindowsServiceOrders.csproj.CoreCompileInputs.cache
+C:\Code\Evalutation\OrdenesCompra\Legacy\WindowsServiceOrders\WindowsServiceOrders\obj\Debug\WindowsServiceOrders.exe
+C:\Code\Evalutation\OrdenesCompra\Legacy\WindowsServiceOrders\WindowsServiceOrders\obj\Debug\WindowsServiceOrders.pdb
+C:\Code\Evalutation\OrdenesCompra\Legacy\WindowsServiceOrders\WindowsServiceOrders\obj\Debug\WindowsServiceOrders.csproj.AssemblyReference.cache

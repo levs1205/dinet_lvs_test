@@ -1,0 +1,6 @@
+C:\Code\Evalutation\OrdenesCompra\Legacy\WcfServiceOrders\WcfServiceOrders\bin\WcfServiceOrders.dll.config
+C:\Code\Evalutation\OrdenesCompra\Legacy\WcfServiceOrders\WcfServiceOrders\bin\WcfServiceOrders.dll
+C:\Code\Evalutation\OrdenesCompra\Legacy\WcfServiceOrders\WcfServiceOrders\bin\WcfServiceOrders.pdb
+C:\Code\Evalutation\OrdenesCompra\Legacy\WcfServiceOrders\WcfServiceOrders\obj\Debug\WcfServiceOrders.csproj.CoreCompileInputs.cache
+C:\Code\Evalutation\OrdenesCompra\Legacy\WcfServiceOrders\WcfServiceOrders\obj\Debug\WcfServiceOrders.dll
+C:\Code\Evalutation\OrdenesCompra\Legacy\WcfServiceOrders\WcfServiceOrders\obj\Debug\WcfServiceOrders.pdb
